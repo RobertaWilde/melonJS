@@ -1,6 +1,6 @@
 ---
 name: melonjs-scenes-and-state
-description: "Use this skill for scene structure and game flow in melonJS — Stage subclasses, the state manager, transitions, pausing, the update loop, timers and tweens. Covers onResetEvent versus the constructor, state.set before state.change, the camera and world lifecycle per stage, and pause-aware timing. Triggers on: Tween, easing, fade out, flash, pulse, punch, shrink back, ease in, ease out, animate over time, countdown in update, Stage, state, state.set, state.change, state.transition, pixelate, iris, star wipe, Trigger transition, retry level, play again, restart, state.reload, state.pause, pauseOnBlur, resumeOnFocus, onResetEvent, onDestroyEvent, onActivateEvent, onDeactivateEvent, PLAY, MENU, LOADING, update loop, GAME_UPDATE, timer, setTimeout, setInterval, Tween, freeze, setFocusEvents, focusEvents, host or portal pause, YouTube Playables onPause, save, save.add, setStorage, createCloudStorage, flush, localStorage, cloud save, high score persistence."
+description: "Use this skill for scene structure and game flow in melonJS — Stage subclasses, the state manager, transitions, pausing, the update loop, timers and tweens. Covers onResetEvent versus the constructor, state.set before state.change, the camera and world lifecycle per stage, and pause-aware timing. Triggers on: Tween, easing, fade out, flash, pulse, punch, shrink back, ease in, ease out, animate over time, countdown in update, Stage, state, state.set, state.change, state.transition, pixelate, iris, star wipe, Trigger transition, retry level, play again, restart, state.reload, state.pause, pauseOnBlur, resumeOnFocus, onResetEvent, onDestroyEvent, onActivateEvent, onDeactivateEvent, PLAY, MENU, LOADING, update loop, GAME_UPDATE, timer, setTimeout, setInterval, Tween, freeze, setFocusEvents, focusEvents, host or portal pause, YouTube Playables onPause, cooldown, save, save.add, setStorage, createCloudStorage, flush, localStorage, cloud save, high score persistence."
 license: MIT
 ---
 
@@ -595,10 +595,47 @@ When `setStorage()` switches storage:
   the previous storage, never registered, is not carried over.
 - Nothing is copied back to the previous storage, nor removed from it.
 
+## Cooldowns that survive a restart
+
+`cooldown` keeps skill cooldowns as absolute expiries under the `cooldowns`
+key of `save` — so they persist, and follow `save.setStorage()` to a cloud
+save. A cooldown is saved as the moment it ends, never a remaining duration,
+so reloading the page does not refresh it; the table is recomputed against
+the current time when it is read back, and what expired while the game was
+closed is already over.
+
+```js
+import { cooldown } from "melonjs";
+
+// align with the server once, at boot: every device then agrees,
+// and changing the system clock gains the player nothing
+const serverNow = await (await fetch("/api/time")).json();
+const offset = serverNow - Date.now();
+cooldown.setClock(() => Date.now() + offset);
+
+if (!cooldown.active("fireball")) {
+    castFireball();
+    cooldown.start("fireball", 5000);          // 5 s, kept across a restart
+}
+
+cooldown.remaining("fireball");                // ms left, for the UI
+cooldown.start("fireball", 2000, "silence");   // a second source holds it too
+cooldown.clear("fireball", "silence");         // lifts that source only
+```
+
+One skill can be on cooldown from several sources at once (its own cast
+cooldown and a silence, say); it is usable again when every source has
+ended. A duration of 0 or less keeps nothing and clears that source. After
+`save.setStorage()` swaps the storage, `cooldown.reload()` reads the new
+table back.
+
 ## Symptom → cause
 
 | symptom | cause |
 |---|---|
+| a cooldown is gone when the player reloads the page or restarts the game | a hand-rolled countdown kept in memory; `cooldown.start()` saves the absolute expiry through `save` and recomputes it against the current time on load |
+| a cooldown ran longer than its duration after the player turned the system clock back | expected, and capped: a rolled-back clock stretches a cooldown only up to its original duration; align `cooldown.setClock()` with the server time to pin it exactly |
+| the same cooldown ends at different moments on different devices | each device reads its own `Date.now()`; fetch the server time once and `cooldown.setClock(() => Date.now() + offset)` |
 | scene builds once and is empty on return | content created in the constructor, not `onResetEvent` |
 | a cloud save behind `save.setStorage()` comes back with the defaults | the storage answered before its data had loaded; await the platform's load, then `save.createCloudStorage({ data, write })` |
 | the platform refuses saves (Facebook's `PENDING_REQUEST`), or the game floods it with them | a hand-written storage saving on every `setItem()`; `save.createCloudStorage()` saves the changes together, one write at a time |

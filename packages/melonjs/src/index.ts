@@ -70,6 +70,7 @@ import UITextButton from "./renderable/ui/uitextbutton.ts";
 import Stage from "./state/stage.ts";
 import state from "./state/state.ts";
 import { boot } from "./system/bootstrap.ts";
+import cooldown from "./system/cooldown.ts";
 import { DOMContentLoaded } from "./system/dom.ts";
 import pool from "./system/legacy_pool.js";
 import save from "./system/save.ts";
@@ -310,6 +311,12 @@ export type {
 	UITextButtonSettings,
 	UITextButtonSkin,
 } from "./renderable/ui/uitextbutton.js";
+// the shape of `cooldown`, and of the records it keeps
+export type {
+	CooldownAPI,
+	CooldownClock,
+	CooldownRecord,
+} from "./system/cooldown.ts";
 export * as device from "./system/device.js";
 export * as event from "./system/event.ts";
 // and the two types it names, so a game can declare a field holding one
@@ -348,6 +355,7 @@ export {
 	ColorMatrix,
 	ColorMatrixEffect,
 	Container,
+	cooldown,
 	DesaturateEffect,
 	DissolveEffect,
 	DitherEffect,
