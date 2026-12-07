@@ -39,6 +39,7 @@ export function setPreventDefault(value: boolean) {
 }
 
 export * from "./gamepad.ts";
+export * from "./inputbuffer.ts";
 export * from "./key.ts";
 export * from "./keyboard.ts";
 export * from "./pointerevent.ts";

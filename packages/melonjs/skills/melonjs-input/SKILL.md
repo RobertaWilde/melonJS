@@ -89,6 +89,67 @@ throws `no action defined for keycode N`. Turning the wheel neither presses
 nor releases a bound button's key (before 20.14 it released the left
 button's).
 
+## Combo input buffering: presses remembered for a frame window
+
+A strict, frame-based combo breaks when a step is sampled one frame late:
+the press happened between two frames, but by the time the fighter's
+`update()` asks, `isKeyPressed` no longer sees it. An `input.InputBuffer`
+remembers each press for a fixed number of frames, so the next combo step
+matches a press made slightly early instead of dropping the chain.
+
+```js
+import { event, input } from "melonjs";
+
+// window: a press stays matchable for this many frames (including the
+// press frame); capacity: how many presses the ring buffer holds
+const buffer = new input.InputBuffer({ window: 6, capacity: 16 });
+
+// feed it from KEYDOWN: an event cannot be missed the way a per-frame
+// poll can be (see "A poll can miss a press entirely" above)
+event.on(event.KEYDOWN, (action) => {
+    if (action) {
+        buffer.push(action);
+    }
+});
+
+// in the fighter's update(), before each combo judgement
+const punch = buffer.consume("punch");
+if (punch) {
+    // punch.frame says when it was pressed; one press is taken once
+}
+```
+
+The contract, and the edges worth testing:
+
+- **The table is refreshed before every judgement.** `update()` advances the
+  frame and prunes every slot whose window has elapsed or that was consumed,
+  and `push` / `consume` / `peek` prune first as well. A default buffer
+  (`autoUpdate: true`, the exported `input.inputBuffer` singleton) registers
+  itself on `GAME_BEFORE_UPDATE`, so the table is never read stale. Pass
+  `autoUpdate: false` and call `update()` yourself for deterministic tests.
+- **`window: 0` disables buffering.** A press is matchable only on its own
+  frame and is pruned by the next `update()`. The window is inclusive: an
+  input pressed on frame `f` with window `w` is still matchable on frame
+  `f + w`, gone on `f + w + 1`.
+- **Repeated presses are separate slots.** Pushing the same action twice
+  keeps both rows; `consume` takes the oldest each call, so one press drives
+  at most one combo step.
+- **Overflow evicts the oldest.** When the buffer holds `capacity` entries a
+  new push reuses the oldest slot and counts the eviction in
+  `stats.overflowed`. Expired and consumed slots are reclaimed first, so a
+  push only overflows genuinely full windows.
+- **`consume` marks, it does not delete.** The consumed row stays visible in
+  `entries` (with `consumed: true`) until the next frame update, which is
+  what makes the input–frame–slot–consumed table auditable; a second
+  `consume` of the same action cannot match it.
+
+`buffer.entries` is the live table as a copied array (oldest first), and
+`buffer.stats` counts `pressed`, `expired`, `overflowed`, `consumed`,
+`missed` and `consumedThenPruned` since construction or `resetStats()`. The
+buffer is a preallocated ring: after construction, `push`, `update` and
+`consume` allocate nothing — 1000 frames of mixed pushes, consumes and table
+reads stay under a millisecond.
+
 ## Pointer events need `isKinematic = false`
 
 **This is the trap.** `Renderable.isKinematic` defaults to `true`, and both the
@@ -476,6 +537,10 @@ input.triggerKeyEvent(input.KEY.LEFT, false);   // release
 | `gameX` holds screen coords where world coords were expected | read on `event.POINTERMOVE`, or on a floating region — use `gameWorldX`/`gameWorldY` |
 | drag stops when leaving the object | region events end at the region — use `event.POINTERMOVE` |
 | jump fires every frame while held | `bindKey` without its third `lock` argument |
+| a combo drops when the next button is pressed a frame or two early | the press is polled once per frame: keep it in an `input.InputBuffer` (`push` on `KEYDOWN`, `consume` in the combo step) and match against the window instead |
+| a buffered press matches on one frame and is gone the next | `consume` marks a slot consumed and the following frame update prunes it; that is the one-press-one-step contract — push again for another step |
+| buffered inputs vanish immediately even with a window set | `window: 0` (or an `update({ frame })` jump past the window): with `0` a press is matchable only on its own frame |
+| `stats.overflowed` grows during normal play | pushes outrun `consume`/pruning past the buffer's `capacity`, so the oldest slots are evicted: raise `capacity` or shorten the window |
 | the arrow keys or Space scroll the page around the game, in a portal's frame | the key is read from `event.KEYDOWN` without a binding, bound with `preventDefault` `false`, or bound after `input.setPreventDefault(false)`; before 20.15.1, also the keys the UI focus takes: bind the key, leaving its `preventDefault` and `input.setPreventDefault` on |
 | the hero keeps walking after an Alt-Tab, until the key is pressed again (before 20.14) | the key's release went to another window: update, held keys are now released on blur |
 | a region with only a `"pointerup"` callback never gets it, or the first finger's release is lost with two on one region (before 20.14) | the release was only delivered to the last pointer to press the region: update |

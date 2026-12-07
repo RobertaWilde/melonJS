@@ -1,5 +1,10 @@
 # Changelog
 
+## [_unreleased_]
+
+### Added
+- Input: `InputBuffer` and the auto-updating `inputBuffer` singleton give strict, frame-based combo chains a frame-window input buffer — each press keeps its input, frame, buffer slot and consumed state in an auditable table, pruned before every judgement; out-of-window presses are dropped, matches consume the slot, overflow evicts the oldest entry, and `stats` reports pressed, expired, overflowed, consumed, missed and consumed-then-pruned counts. The buffer is a preallocated ring with zero allocation after construction: 1000 frames of pushes, consumes and table reads take under 1 ms
+
 ## [20.19.0] (melonJS 2) - _2026-12-07_
 
 **Highlights:** a simple built-in 3D physics: a character can walk, jump and collide on a 3D level with no adapter to download. For a full 3D simulation, see [`@melonjs/rapier3d-adapter`](https://www.npmjs.com/package/@melonjs/rapier3d-adapter). The built-in physics also takes about **70 to 90%** less time, in 2D and in 3D, and leaves about **90%** less for the garbage collector.
