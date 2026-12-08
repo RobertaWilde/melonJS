@@ -243,6 +243,16 @@ export { ObservableVector3d } from "./math/observableVector3d.ts";
 export { Quaternion } from "./math/quaternion.ts";
 export { Vector2d } from "./math/vector2d.ts";
 export { Vector3d } from "./math/vector3d.ts";
+export * as network from "./network/index.ts";
+export type {
+	PositionLike,
+	PositionSmootherSettings,
+	PositionSnapshot,
+} from "./network/position-smoother.ts";
+export {
+	NetworkPositionSmoother,
+	PositionSmoother,
+} from "./network/position-smoother.ts";
 export type {
 	AdapterCapabilities,
 	AdapterOptions,

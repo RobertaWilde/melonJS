@@ -1,5 +1,10 @@
 # Changelog
 
+## [_unreleased_]
+
+### Added
+- Network: `network.PositionSmoother` moves a character toward the newest authoritative position with a frame-rate-independent, monotonic correction. It rejects stale or duplicate snapshots by sequence or server time, never extrapolates past the target, and settles exactly within 0.05 units, so network jitter no longer pulls the character back or sends it skating past the server position
+
 ## [20.19.0] (melonJS 2) - _2026-12-07_
 
 **Highlights:** a simple built-in 3D physics: a character can walk, jump and collide on a 3D level with no adapter to download. For a full 3D simulation, see [`@melonjs/rapier3d-adapter`](https://www.npmjs.com/package/@melonjs/rapier3d-adapter). The built-in physics also takes about **70 to 90%** less time, in 2D and in 3D, and leaves about **90%** less for the garbage collector.

@@ -65,7 +65,8 @@ it: a project outside the first list is better served by something else.
   not physically based materials, and shadows are soft blobs on the ground,
   not shadow maps.
 - **Multiplayer is the point.** Nothing in the engine does networking: bring a
-  library, and plan the synchronisation yourself.
+  library, and plan the synchronisation yourself. Once an authoritative
+  position arrives, `network.PositionSmoother` keeps it smooth.
 - **The target has no JavaScript runtime**, a native console or desktop build
   for one. melonJS needs a browser, a web view around one, or a runtime such as
   nx.js.
@@ -134,6 +135,7 @@ what it is called here:
 | [melonjs-renderables](../melonjs-renderables/SKILL.md) | Subclassing `Renderable`, custom `draw()`, draw order, anchors, `floating`, post effects on an object. |
 | [melonjs-sprites-and-animation](../melonjs-sprites-and-animation/SKILL.md) | `Sprite`, frame animation, texture atlases (TexturePacker / Aseprite / ShoeBox, or any tool exporting their JSON layout), tint, flip, pooling. |
 | [melonjs-input](../melonjs-input/SKILL.md) | Keyboard actions, pointer and touch handling, drag, gamepad, virtual controls (fixed or floating sticks and buttons, tap to act). |
+| [melonjs-networking](../melonjs-networking/SKILL.md) | Authoritative positions from a server: smooth correction, stale packet rejection, convergence, and jitter that looks like rubber-banding or ice-skating. |
 | [melonjs-physics](../melonjs-physics/SKILL.md) | Collision, bodies, movement, spatial queries, and the planck / matter / Rapier / Rapier 3D adapters. |
 | [melonjs-math](../melonjs-math/SKILL.md) | Vectors and matrices: what mutates, what allocates, and interpolating with lerp, slerp, damp or moveTowards. |
 | [melonjs-tilemaps](../melonjs-tilemaps/SKILL.md) | Tiled maps, LDtk levels and Sprite Fusion maps — TMX/TSX, `.ldtk` and Sprite Fusion loading, spawning entities from objects, collision layers, isometric maps, reading and changing tiles at run time (a tile layer as the game board). |
