@@ -1,5 +1,11 @@
 # Changelog
 
+## [_unreleased_]
+
+### Added
+
+- Physics: `CollisionGroupValidator` validates bounded collision-group tables and reciprocal mask pairs before runtime, with common/all-open/all-closed/one-sided presets, structured rejection codes, an observable rejection log, a hard cap of 32 groups, and a shared `SharedArrayBuffer` table for worker-thread updates. The built-in detector now calls the shared `collisionMasksAllow` predicate, preserving the previous two-bitwise-test behavior on the collision hot path.
+
 ## [20.19.0] (melonJS 2) - _2026-12-07_
 
 **Highlights:** a simple built-in 3D physics: a character can walk, jump and collide on a 3D level with no adapter to download. For a full 3D simulation, see [`@melonjs/rapier3d-adapter`](https://www.npmjs.com/package/@melonjs/rapier3d-adapter). The built-in physics also takes about **70 to 90%** less time, in 2D and in 3D, and leaves about **90%** less for the garbage collector.

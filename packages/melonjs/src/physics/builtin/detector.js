@@ -1,5 +1,6 @@
 import { warnOnce } from "../../lang/console.js";
 import { EPSILON } from "../../math/math.ts";
+import { collisionMasksAllow } from "../collision-group-validator.ts";
 import ResponseObject, { pushContactNormal } from "../response.js";
 import { raycastQuery } from "./2d/raycast.ts";
 import {
@@ -1376,8 +1377,12 @@ class Detector {
 			bodyA.shapes.length > 0 &&
 			bodyB.shapes.length > 0 &&
 			!(bodyA.isStatic === true && bodyB.isStatic === true) &&
-			(bodyA.collisionMask & bodyB.collisionType) !== 0 &&
-			(bodyA.collisionType & bodyB.collisionMask) !== 0
+			collisionMasksAllow(
+				bodyA.collisionType,
+				bodyA.collisionMask,
+				bodyB.collisionType,
+				bodyB.collisionMask,
+			)
 		);
 	}
 

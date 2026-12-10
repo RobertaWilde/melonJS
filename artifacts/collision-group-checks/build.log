@@ -1,0 +1,10 @@
+
+> melonjs@20.19.0 build /home/dev/feedback/uid76685/packages/melonjs
+> tsx scripts/build.js && pnpm types
+
+
+> melonjs@20.19.0 types /home/dev/feedback/uid76685/packages/melonjs
+> tsc --project tsconfig.build.json && tsx scripts/strip-internal.ts && tsx scripts/check-declarations.ts
+
+strip-internal: removed 1139 internal declaration(s) across 179 file(s)
+check-declarations: 376 declaration file(s) checked, consumer fixture compiles

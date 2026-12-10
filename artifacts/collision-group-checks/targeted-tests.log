@@ -1,0 +1,10 @@
+
+ RUN  v4.1.12 /home/dev/feedback/uid76685/packages/melonjs
+
+11:10:12 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  11:10:11
+   Duration  2.19s (transform 0ms, setup 6ms, import 949ms, tests 171ms, environment 0ms)
+

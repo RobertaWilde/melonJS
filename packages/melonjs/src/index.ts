@@ -267,6 +267,45 @@ export { Bounds } from "./physics/bounds.ts";
 export { AABB3d } from "./physics/broadphase/aabb3d.ts";
 export { default as BuiltinAdapter } from "./physics/builtin/builtin-adapter.ts";
 export { collision } from "./physics/collision.js";
+export type {
+	CollisionGroupCodeValue,
+	CollisionGroupDefinition,
+	CollisionGroupMaskSnapshot,
+	CollisionGroupModeValue,
+	CollisionGroupPairDecision,
+	CollisionGroupPairDirection,
+	CollisionGroupPairOptions,
+	CollisionGroupPresetValue,
+	CollisionGroupRecord,
+	CollisionGroupRegistrationResult,
+	CollisionGroupRejectionEvent,
+	CollisionGroupSharedRecord,
+	CollisionGroupSharedTableOptions,
+	CollisionGroupSharedWriteResult,
+	CollisionGroupTableReplaceResult,
+	CollisionGroupTableValidationReport,
+	CollisionGroupValidatorOptions,
+	CollisionGroupVerdictValue,
+} from "./physics/collision-group-validator.ts";
+export {
+	COLLISION_GROUP_BITS,
+	COLLISION_GROUP_LIMITS,
+	CollisionGroupCode,
+	CollisionGroupMode,
+	CollisionGroupPreset,
+	CollisionGroupSharedTable,
+	CollisionGroupValidationError,
+	CollisionGroupValidator,
+	collisionGroupValidator,
+	collisionMasksAllow,
+	collisionSharedSlotsAllow,
+	createCollisionGroupValidator,
+	createPresetCollisionGroupValidator,
+	directionalMaskAllows,
+	isValidCollisionMask,
+	normalizeCollisionGroupDefinition,
+	normalizeCollisionMask,
+} from "./physics/collision-group-validator.ts";
 export * as plugin from "./plugin/plugin.ts";
 // `createPool` is public because the deprecation path needs it: a game moving
 // off `pool.register(name, Class, true)` has to be able to build a pool for

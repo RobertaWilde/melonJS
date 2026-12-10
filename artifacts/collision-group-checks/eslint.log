@@ -1,0 +1,337 @@
+
+> melonjs@20.19.0 lint /home/dev/feedback/uid76685/packages/melonjs
+> eslint .
+
+
+/home/dev/feedback/uid76685/packages/melonjs/src/application/application.ts
+    99:6   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+   109:40  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+   433:8   warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+   479:42  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+   610:16  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+   621:37  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+   695:27  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+   702:7   warning  Unnecessary conditional, value is always falsy      @typescript-eslint/no-unnecessary-condition
+   811:7   warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+   850:20  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+   970:5   warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+   975:26  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+   999:4   warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+  1004:22  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+  1074:5   warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  1076:45  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  1083:7   warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+  1093:16  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+  1096:23  warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+  1278:6   warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  1312:33  warning  Unnecessary optional chain on a non-nullish value   @typescript-eslint/no-unnecessary-condition
+  1323:4   warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/application/header.ts
+  56:20  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/application/resize.ts
+  87:7  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/audio/playback.ts
+  207:48  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/camera/camera3d.ts
+  498:39  warning  Unnecessary conditional, comparison is always false, since `"orthographic" !== "orthographic"` is false  @typescript-eslint/no-unnecessary-condition
+  607:34  warning  Unnecessary conditional, comparison is always false, since `"orthographic" !== "orthographic"` is false  @typescript-eslint/no-unnecessary-condition
+  867:27  warning  Unnecessary conditional, the types have no overlap                                                       @typescript-eslint/no-unnecessary-condition
+  874:28  warning  Unnecessary conditional, comparison is always false, since `"exp2" !== "exp2"` is false                  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/camera/effects/fade_effect.ts
+  111:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  122:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  127:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/camera/effects/mask_effect.ts
+   251:13  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+   722:8   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+   722:39  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+   831:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+   933:16  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+   971:18  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  1003:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  1008:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/camera/effects/pixelate_transition_effect.ts
+   90:31  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  154:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/earcut.ts
+   69:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  108:40  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  108:47  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  117:34  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  117:41  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  472:2   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  505:46  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  506:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  507:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  510:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  511:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/ellipse.ts
+  299:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  335:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/line.ts
+  40:9  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  78:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  82:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/polygon.ts
+  303:8  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  315:8  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  447:9  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  477:9  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  513:9  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/rectangle.ts
+  233:16  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/roundrect.ts
+  324:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/geometries/sphere.ts
+  116:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  117:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  180:3  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/input/gamepad.ts
+   91:3   warning  Forbidden non-null assertion                                                           @typescript-eslint/no-non-null-assertion
+  330:36  warning  Unnecessary optional chain on a non-nullish value                                      @typescript-eslint/no-unnecessary-condition
+  630:13  warning  Unnecessary conditional, comparison is always true, since `"axes" === "axes"` is true  @typescript-eslint/no-unnecessary-condition
+  632:27  warning  Forbidden non-null assertion                                                           @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/input/pointer.ts
+  308:18  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/input/pointerevent.ts
+   271:4   warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   285:7   warning  Unnecessary conditional, value is always falsy                                                      @typescript-eslint/no-unnecessary-condition
+   296:38  warning  Unnecessary conditional, the types have no overlap                                                  @typescript-eslint/no-unnecessary-condition
+   301:7   warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+   308:23  warning  Unnecessary conditional, value is always falsy                                                      @typescript-eslint/no-unnecessary-condition
+   358:21  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+   440:14  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+   444:15  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+   503:19  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   510:11  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   512:8   warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   515:20  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   609:22  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   703:10  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   714:54  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   812:10  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   849:15  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   867:14  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   938:3   warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1206:19  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+  1209:7   warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+  1246:8   warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/level/ldtk/level.ts
+  142:22  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  145:20  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/level/ldtk/renderables.ts
+  229:30  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/loader/loader.js
+  187:10  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-deprecated')
+
+/home/dev/feedback/uid76685/packages/melonjs/src/math/matrix2d.ts
+   96:14  warning  Unnecessary conditional, comparison is always true, since `6 === 6` is true  @typescript-eslint/no-unnecessary-condition
+  399:9   warning  Forbidden non-null assertion                                                 @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/math/matrix3d.ts
+  377:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  378:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  379:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  380:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  381:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  382:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  383:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  384:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  385:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  386:10  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  943:9   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/particles/emitter.ts
+  445:52  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  568:12  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  575:7   warning  Unnecessary conditional, value is always falsy                                                      @typescript-eslint/no-unnecessary-condition
+  624:8   warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+  884:47  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/particles/particle.ts
+  632:19  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+  654:24  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  654:34  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  661:11  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  665:10  warning  Unnecessary conditional, value is always truthy                                                     @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/physics/bounds.ts
+  289:16  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+  422:16  warning  Forbidden non-null assertion                       @typescript-eslint/no-non-null-assertion
+  476:9   warning  Forbidden non-null assertion                       @typescript-eslint/no-non-null-assertion
+  501:9   warning  Forbidden non-null assertion                       @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/physics/broadphase/aabb3d.ts
+  253:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  254:9  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/physics/broadphase/octree.ts
+   127:15  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   526:4   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+   624:4   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+   656:24  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   684:37  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   820:10  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   894:4   warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   895:4   warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   916:10  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+   962:10  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  1021:10  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/physics/broadphase/quadtree.ts
+   78:15  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  377:4   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  492:4   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  542:24  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  574:37  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/physics/builtin/builtin-adapter.ts
+   489:26  warning  Unnecessary conditional, value is always truthy     @typescript-eslint/no-unnecessary-condition
+   524:8   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  1213:48  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/plugin/plugin.ts
+  107:31  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  110:6   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/polyfill/ellipse.ts
+  105:5  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  112:5  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/polyfill/roundrect.ts
+  366:5  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  371:5  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  379:5  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/text/glyph.ts
+  56:8  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uibaseelement.ts
+   81:46  warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  410:5   warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  411:5   warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+  820:26  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uicheckbox.ts
+  669:17  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uifocus.ts
+  302:25  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  405:25  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uilabel.ts
+  43:35  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uipanel.ts
+   795:5   warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+   938:19  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+  1181:10  warning  Unnecessary conditional, the types have no overlap                                                  @typescript-eslint/no-unnecessary-condition
+  1383:33  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1384:31  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1384:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1385:31  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1385:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1448:14  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1448:36  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1452:31  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1476:15  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1476:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1495:15  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  1495:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1512:34  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1705:7   warning  Unnecessary conditional, the types have no overlap                                                  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uislider.ts
+   820:11  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+   872:33  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+   873:31  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+   873:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+   874:31  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+   874:37  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+   928:31  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+   958:34  warning  Unnecessary optional chain on a non-nullish value                                                   @typescript-eslint/no-unnecessary-condition
+  1045:17  warning  Forbidden non-null assertion                                                                        @typescript-eslint/no-non-null-assertion
+  1139:50  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/renderable/ui/uitextbutton.ts
+  616:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  629:7   warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  707:16  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  714:5   warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  715:6   warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+  732:26  warning  Forbidden non-null assertion                        @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/state/stage.ts
+  246:29  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+  247:39  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  268:7   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  292:23  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  292:26  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+  341:7   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  341:14  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  343:9   warning  Unnecessary conditional, value is always falsy     @typescript-eslint/no-unnecessary-condition
+  555:8   warning  Unnecessary conditional, value is always falsy     @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/system/device.ts
+  142:17  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  152:4   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  196:2   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  209:22  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  403:6   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  403:25  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+  500:20  warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  837:6   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  839:7   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+  890:6   warning  Unnecessary conditional, value is always truthy    @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/system/platform.ts
+  55:45  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/system/pool.ts
+  187:8  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  199:9  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+  219:9  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/src/utils/utils.ts
+   71:8   warning  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+  101:14  warning  Forbidden non-null assertion                     @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/utils/xml.ts
+  56:5   warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+  61:12  warning  Forbidden non-null assertion  @typescript-eslint/no-non-null-assertion
+
+/home/dev/feedback/uid76685/packages/melonjs/src/video/webgl/lighting/pack3d.ts
+  119:34  warning  Unnecessary conditional, comparison is always true, since `"spot" === "spot"` is true               @typescript-eslint/no-unnecessary-condition
+  125:33  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  139:29  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+  142:16  warning  Unnecessary conditional, expected left-hand side of `??` operator to be possibly null or undefined  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/tests/helpers/ldtk-tileset-checks.ts
+  326:7  warning  Unnecessary conditional, the types have no overlap  @typescript-eslint/no-unnecessary-condition
+
+/home/dev/feedback/uid76685/packages/melonjs/tests/sprite-offscreen-image.spec.ts
+  50:7  warning  Unnecessary optional chain on a non-nullish value  @typescript-eslint/no-unnecessary-condition
+
+✖ 229 problems (0 errors, 229 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+

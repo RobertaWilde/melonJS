@@ -416,6 +416,100 @@ resolved from it mints its own shapes.
 `Body#fromJSON()` and passing an exported list to `addShape()` are the old,
 built-in-only spelling of this and are deprecated since 20.7.0.
 
+### Validate collision groups before the playtest
+
+The built-in filter is the reciprocal bit test `(maskA & typeB) !== 0 &&
+(maskB & typeA) !== 0`. A mask that points at another group is not enough by
+itself: the other body's mask must point back. The new
+`CollisionGroupValidator` turns that rule into a bounded configuration check
+that the detector calls on its hot path through `collisionMasksAllow`.
+
+```js
+import {
+	CollisionGroupPreset,
+	CollisionGroupValidator,
+	createPresetCollisionGroupValidator,
+} from "melonjs";
+import { collision } from "melonjs";
+
+// The corrected shooter layout: player and ally exclude each other's bits,
+// while enemy and friendly bullet accept each other.
+const groups = createPresetCollisionGroupValidator(
+	CollisionGroupPreset.COMMON,
+	{
+		onRejection(event) {
+			console.warn(event.code, event.message, event.details);
+		},
+	},
+);
+
+const report = groups.validateTable();
+if (!report.valid) {
+	throw new Error(`Invalid collision groups: ${report.issueCount} one-sided rule(s)`);
+}
+
+// Body-like objects and registered keys are both accepted. This safe call
+// validates raw values and never throws for a missing/hostile reference.
+groups.canCollide("bullet", "enemy"); // true in COMMON
+groups.canCollide("player", "ally");  // false in COMMON
+
+// Register a project's own table with a hard cap of 32 distinct groups.
+const validator = new CollisionGroupValidator({ maxGroups: 32 });
+const result = validator.replaceGroups([
+	{ id: "player", collisionType: collision.types.PLAYER_OBJECT, collisionMask: collision.types.WORLD_SHAPE | collision.types.ENEMY_OBJECT },
+	{ id: "ally", collisionType: collision.types.NPC_OBJECT, collisionMask: collision.types.WORLD_SHAPE | collision.types.ENEMY_OBJECT },
+	{ id: "enemy", collisionType: collision.types.ENEMY_OBJECT, collisionMask: collision.types.WORLD_SHAPE | collision.types.PLAYER_OBJECT | collision.types.NPC_OBJECT | collision.types.PROJECTILE_OBJECT },
+	{ id: "bullet", collisionType: collision.types.PROJECTILE_OBJECT, collisionMask: collision.types.WORLD_SHAPE | collision.types.ENEMY_OBJECT },
+]);
+if (!result.ok) {
+	console.warn(result.code, result.message);
+}
+```
+
+The four presets make the required matrices explicit:
+
+| Preset | Decision |
+| --- | --- |
+| `COMMON` | Friendly `player`/`ally` pairs are closed; player/ally vs enemy and bullet vs enemy are bidirectionally open. |
+| `ALL_OPEN` | Every registered group pair passes because every mask is `ALL_OBJECT`. |
+| `ALL_CLOSED` | Every pair is denied because every mask is `NO_OBJECT`. |
+| `ONE_SIDED_ALLOW` | The bullet mask names the enemy but the enemy mask omits `PROJECTILE_OBJECT`; the physical predicate denies the pair and `validateTable()` reports `COLLISION_GROUP_ONE_SIDED_FILTER`. |
+
+Use `checkPair()` for diagnostics: it returns a frozen `{ allowed, code, direction, masks }`
+result instead of throwing. Invalid 32-bit masks, non-integers, getters that
+throw and unknown group keys return `verdict: "reject"` with
+`COLLISION_GROUP_INVALID_MASK` or `COLLISION_GROUP_MISSING_GROUP`, and emit a
+bounded rejection event to `onRejection` and `getRejectionEvents()`. The
+observation log retains at most 256 events; the table retains at most 32
+canonical groups (a smaller `maxGroups` is allowed, but no configuration can
+raise the hard cap). Upserting an existing id does not consume another slot.
+
+The per-pair physics path calls `collisionMasksAllow`, the same two bitwise
+operations as the old inline expression, and allocates nothing. The separate
+`checkPair()` validation is for configuration/editor checks, not the hot
+broadphase loop. The repository benchmarks compare the method against the old
+expression with a 1.05 overhead gate:
+
+```bash
+pnpm -F melonjs bench:collision-groups
+pnpm -F melonjs bench:collision-groups:concurrency
+```
+
+Synchronous table updates publish frozen records or replace the whole table
+atomically. For worker-thread updates over shared memory,
+`CollisionGroupSharedTable` uses a fixed typed-array layout, an Atomics writer
+lock and a per-record seqlock; pass its `buffer` to workers and construct a
+second table wrapper around the same `SharedArrayBuffer`. In a normal browser
+physics loop, one main-thread validator is enough because the engine steps
+are not preempted in the middle of a synchronous pair test.
+
+A correct group table still has to be assigned to every `bodyDef`: the
+validator checks the numbers you give it, and a body that leaves
+`collisionType`/`collisionMask` unset keeps the engine defaults (`ENEMY_OBJECT`
+and `ALL_OBJECT`). Run `validateTable()` when the group configuration is built
+and again after loading an editor-exported table; do not wait for a playtest
+to notice a reciprocal mask is missing.
+
 ### Which shapes each backend can actually simulate
 
 | shape | builtin | matter | planck | rapier |
@@ -1456,6 +1550,10 @@ yourself through `adapter.world` with `world.removeImpulseJoint()` /
 | `raycast` / `queryAABB` finds nothing | `isKinematic` still `true`, or no `world.update` yet (built-in) |
 | `new RapierAdapter()` (or `Rapier3dAdapter`) throws "Rapier is not loaded yet" | its WebAssembly loads asynchronously; preload it as an asset with `loader.setParser` (see *Picking one*), or `await X.load()` / `X.create(options)` first |
 | a fast body passes through a thin one (Rapier) | continuous collision is per body and off by default: `(body as RapierAdapter.Body).enableCcd(true)` |
+| friendly units collide with or push each other | both reciprocal mask tests can pass because the friendly category is present in each other's masks; give friendly groups a type/mask pair that excludes the shared friendly bits, and check it with `createPresetCollisionGroupValidator(CollisionGroupPreset.COMMON).validateTable()` |
+| a bullet overlaps an enemy and no hit/collision is reported | one mask points at the other category but the reverse mask omits it (for example bullet mask includes `ENEMY_OBJECT` while enemy mask has no `PROJECTILE_OBJECT`); the engine requires both directions, and `CollisionGroupValidator` reports `COLLISION_GROUP_ONE_SIDED_FILTER` |
+| group registration returns `COLLISION_GROUP_TABLE_FULL` | the bounded table already holds 32 canonical groups; upsert an existing id, reuse a bit category, or replace the table with a smaller unique set |
+| `checkPair()` returns `verdict: "reject"` with `COLLISION_GROUP_INVALID_MASK` | a mask is not a finite integer in the signed/unsigned 32-bit range (for example `2 ** 32`, a float, string or `NaN`); normalize with `normalizeCollisionMask()` or reject the configuration before assigning it to a body |
 | `normal` is `(0, 0)` and `depth` is `0` (Rapier) | a sensor contact or an `onCollisionEnd`: Rapier computes no contact there |
 | `querySphere` / `raycast3d` is not a function | matter, planck or Rapier: all are 2D-only and omit them |
 | `querySphere` returns `[]` and `raycast3d` returns `null` (built-in) | no 3D broadphase: `world.sortOn !== "depth"`; they need a `Camera3d` stage |

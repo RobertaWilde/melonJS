@@ -1,0 +1,615 @@
+
+ RUN  v4.1.12 /home/dev/feedback/uid76685/packages/melonjs
+
+11:05:26 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:05:26 AM [vite] (client) [console.warn] melonJS: overriding Tiled object factory for shape type
+11:05:26 AM [vite] (client) [console.warn] melonJS: overriding Tiled object factory for shape type
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2055:9
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2303:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2338:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2379:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2432:17
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2432:17
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2432:17
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2432:17
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2432:17
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2453:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2495:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new TileMap (http://localhost:63315/src/level/tiled/TileMap.js:507:5)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/tmxtilemap.spec.js?import&browserv=1796871926593:2516:16
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:26 AM [vite] (client) [console.warn] ShaderEffect requires a GPU backend and is disabled on this renderer (no programmable pipeline)
+11:05:35 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:05:40 AM [vite] (client) [console.warn] melonJS: the built-in physics resolves a ConvexHull3d as its bounding Box3d, which never turns. For exact 3D shapes and bodies that tumble and stack, use @melonjs/rapier3d-adapter.
+11:05:40 AM [vite] (client) [console.warn] melonJS: the built-in physics turns bodies about Z only, so setRotation() keeps the part of a turn about Z. For bodies that turn in 3D, use @melonjs/rapier3d-adapter.
+11:05:40 AM [vite] (client) [console.warn] melonJS: the built-in physics turns bodies about Z only, so setAngularVelocity() keeps the spin about Z. For bodies that turn in 3D, use @melonjs/rapier3d-adapter.
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:05:42 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:05:43 AM [vite] (client) [console.warn] melonJS: this mesh shader declares neither `uModelMatrix` nor `uViewMatrix` — mesh geometry is supplied in model space, so the mesh will be drawn unplaced and without the camera. Multiply the vertex position by `uProjectionMatrix * uViewMatrix * uModelMatrix`, and tint with `uTint`.
+11:05:43 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at Body.addShape (http://localhost:63315/src/physics/builtin/body.js:1079:4)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/body.spec.js?import&browserv=1796871943823:184:24
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:44 AM [vite] (client) [console.warn] melonJS: overriding parser for fontface format
+11:05:44 AM [vite] (client) [console.warn] melonJS: MTL texture "/data/models/nope.png" could not be loaded
+11:05:46 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new CanvasTexture (http://localhost:63315/src/lang/deprecated.js:32:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/texture.spec.js?import&browserv=1796871945889:34:25
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:05:46 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/texture.spec.js?import&browserv=1796871945889:524:10
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:05:46 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 10x10, truncating the frame grid to 40x30
+11:05:46 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 20x20, truncating the frame grid to 60x40
+11:05:46 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 10x10, truncating the frame grid to 40x30
+11:05:46 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 20x20, truncating the frame grid to 60x40
+11:05:46 AM [vite] (client) [console.warn] melonJS: layer "ground" forced renderMode "shader" not available (no-gpu-renderer) — falling back to perTile
+stdout | tests/font.spec.js > Font : Text
+CANVAS renderer | Web Audio | pixel ratio 1 | desktop | landscape-primary | en-US
+stdout | tests/font.spec.js > Font : Text
+resolution: requested 800x600 (SDR), got 800x600 (SDR)
+stdout | tests/font.spec.js > Font : Text
+physics: builtin
+ ❯ |chromium| tests/font.spec.js (92 tests | 1 failed) 41ms
+       × should wrap long text within the given width 1ms
+11:05:51 AM [vite] (client) [console.warn] melonJS: MTL texture "/data/models/multitex-nowhere.png" could not be loaded
+11:05:55 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:05:57 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:05:59 AM [vite] (client) [console.warn] ShaderEffect has no glsl body and is disabled on this renderer (provide a { glsl: ... } source)
+11:06:00 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:01 AM [vite] (client) [console.warn] melonJS: layer "ground" using legacy tile renderer (no tilesets)
+11:06:01 AM [vite] (client) [console.warn] melonJS: layer "ground" using legacy tile renderer (no tilesets)
+11:06:01 AM [vite] (client) [console.warn] melonJS: layer "ground" using legacy tile renderer (no tilesets)
+11:06:01 AM [vite] (client) [console.warn] melonJS: layer "ground" using legacy tile renderer (no tilesets)
+11:06:01 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 48x48, truncating the frame grid to 240x240
+11:06:02 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new CanvasTexture (http://localhost:63315/src/lang/deprecated.js:32:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/createPattern_repeat_parity.spec.js?import&browserv=1796871962124:67:19
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (FollowCam) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:03 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:06 AM [vite] (client) [console.warn] melonJS: the built-in physics resolves a TriangleMesh3d exactly against a Sphere and a Capsule3d only; against a Box3d it collides as its bounding Box3d. For every pair exact, use @melonjs/rapier3d-adapter.
+11:06:08 AM [vite] (client) [console.warn] melonJS: the built-in physics resolves a TriangleMesh3d exactly against a Sphere and a Capsule3d only; against a TriangleMesh3d it collides as its bounding Box3d. For every pair exact, use @melonjs/rapier3d-adapter.
+11:06:09 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:09 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/roundrect.spec.ts?import&browserv=1796871969555:7:8
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at wrapper (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:722:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2272:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2622:52
+11:06:10 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:13 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:18 AM [vite] (client) [console.warn] melonJS: concave collision polygon detected, decomposing into convex triangles
+11:06:19 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:21 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:22 AM [vite] (client) [console.warn] melonJS: the built-in physics turns bodies about Z only, so setRotation() keeps the part of a turn about Z. For bodies that turn in 3D, use @melonjs/rapier3d-adapter.
+11:06:22 AM [vite] (client) [console.warn] melonJS: the built-in physics turns bodies about Z only, so setAngularVelocity() keeps the spin about Z. For bodies that turn in 3D, use @melonjs/rapier3d-adapter.
+11:06:22 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at make (http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/anchorpoint-presets.spec.js?import&browserv=1796871982822:92:11)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/anchorpoint-presets.spec.js?import&browserv=1796871982822:169:14
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:06:23 AM [vite] (client) [console.warn] hdrOutput: true was requested but the WebGL2 backend cannot present in extended range (no browser implements the drawing-buffer tone mapping that would allow it) — presenting in SDR
+11:06:23 AM [vite] (client) [console.warn] hdr: true was requested but this WebGL2 driver cannot render into a half-float color buffer (neither EXT_color_buffer_float nor EXT_color_buffer_half_float is available) — falling back to 8 bits per channel
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] melonJS: failed loading no-such-clip, disabling audio
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.error] melonJS: failed loading no-such-clip-2
+11:06:23 AM [vite] (client) [console.warn] melonJS: failed loading undecodable, disabling audio
+11:06:23 AM [vite] (client) [console.warn] melonJS: failed loading no-codec, disabling audio
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] melonJS: failed loading ghost-sfx, disabling audio
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] melonJS: failed loading fetch-cred-clip, disabling audio
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:06:23 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:24 AM [vite] (client) [console.warn] GLShader: no usable realization — provide {vertex, fragment} GLSL sources with a WebGL context, and/or a complete `wgsl` module for the WebGPU renderer
+11:06:24 AM [vite] (client) [console.warn] GLShader: no usable realization — provide {vertex, fragment} GLSL sources with a WebGL context, and/or a complete `wgsl` module for the WebGPU renderer
+11:06:24 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:26 AM [vite] (client) [console.warn] melonJS: vertex attribute "c" not found in the shader — skipped in the vertex state
+11:06:28 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/sprite-trimming.spec.js?import&browserv=1796871988854:262:19
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+11:06:29 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:30 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/builtin-adapter-lifecycle.spec.js?import&browserv=1796871990354:193:9
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at wrapper (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:722:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2272:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2622:52
+11:06:30 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.pull (http://localhost:63315/src/system/legacy_pool.js:160:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/builtin-adapter-lifecycle.spec.js?import&browserv=1796871990354:197:19
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:06:30 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:32 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:32 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at factory (http://localhost:63315/src/level/tilemap/objects.js:241:15)
+    at createLevelObject (http://localhost:63315/src/level/tilemap/objects.js:387:17)
+    at buildGroup (http://localhost:63315/src/level/tiled/TileMap.js:215:36)
+    at TileMap.getObjects (http://localhost:63315/src/level/tiled/TileMap.js:780:4)
+    at Object.add (http://localhost:63315/src/level/tiled/TileMap.js:744:10)
+    at http://localhost:63315/src/level/tilemap/populate.js:81:10
+    at populateContainer (http://localhost:63315/src/level/tilemap/populate.js:49:3)
+    at addLevelToContainer (http://localhost:63315/src/level/tilemap/populate.js:78:2)
+11:06:32 AM [vite] (client) [console.warn] melonJS: concave collision polygon detected, decomposing into convex triangles
+11:06:32 AM [vite] (client) [console.warn] melonJS: concave collision polygon detected, decomposing into convex triangles
+11:06:33 AM [vite] (client) [console.warn] melonJS: failed loading audit-flaky-a, disabling audio
+11:06:34 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at new TestEntity (http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/bughunt-renderables.spec.js?import&browserv=1796871994303:107:4)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/bughunt-renderables.spec.js?import&browserv=1796871994303:112:14
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:06:34 AM [vite] (client) [console.warn] melonJS: the built-in physics resolves a ConvexHull3d as its bounding Box3d, which never turns. For exact 3D shapes and bodies that tumble and stack, use @melonjs/rapier3d-adapter.
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:38 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:39 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:40 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:43 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:44 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/rectangle.spec.ts?import&browserv=1796872004169:12:8
+    at wrapper (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:888:28)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:294:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:901:10
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2272:10)
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aVertex" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aRegion" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aColor" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: vertex attribute "aNormal" not found in the shader — skipped in the vertex state
+11:06:45 AM [vite] (client) [console.warn] melonJS: shader attribute location mismatch: "aVertex" at 0 (expected -1), "aRegion" at 1 (expected -1), "aColor" at 2 (expected -1), "aTextureId" at 3 (expected -1), "aFrame" at 4 (expected -1) — custom shaders must declare the batcher's attributes first, in layout order (vertex data will be read incorrectly)
+11:06:48 AM [vite] (client) [Unhandled error] Error: deferred boom
+ > tests/utils.spec.js:119:11
+    117 |  			window.addEventListener("unhandledrejection", onRejection);
+    118 |  			utils.function.defer(() => {
+    119 |  				throw new Error("deferred boom");
+        |             ^
+    120 |  			}, null);
+    121 |  			await new Promise((resolve) => {
+
+11:06:48 AM [vite] (client) [console.error] Error: Uncaught Error: deferred boom
+    at throwUnhandlerError (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+browser@4.1.12_vite@8.3.8_@types+node@25.6.2_esbuild@0.28.1_tsx@4.23.12_yaml@2.9.1__vitest@4.1.12/node_modules/@vitest/browser/dist/client/error-catcher.js:38:33)
+11:06:49 AM [vite] (client) [console.warn] melonJS: overriding parser for font-rules format
+11:06:49 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at pictureIn (http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/sprite-rotated-frame.spec.js?import&browserv=1796872009586:249:19)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/sprite-rotated-frame.spec.js?import&browserv=1796872009586:254:23
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+stdout | tests/text-gradient.spec.js > Text — gradient fill
+CANVAS renderer | Web Audio | pixel ratio 1 | desktop | landscape-primary | en-US
+stdout | tests/text-gradient.spec.js > Text — gradient fill
+resolution: requested 64x64 (SDR), got 64x64 (SDR)
+stdout | tests/text-gradient.spec.js > Text — gradient fill
+physics: builtin
+ ❯ |chromium| tests/text-gradient.spec.js (8 tests | 1 failed) 9ms
+     × gives every line of a multi-line label the same ramp 2ms
+11:06:52 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 16x16, truncating the frame grid to 64x64
+11:06:52 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 17x17, truncating the frame grid to 51x34
+11:06:52 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 16x16, truncating the frame grid to 64x64
+11:06:52 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:06:54 AM [vite] (client) [console.warn] Application: `cameraClass` (Camera3d) declares `defaultSortOn = "depth"` (Camera3d or subclass), which requires a renderer with a depth buffer — the active renderer has none, and so has no 3D projection path and no `drawMesh`. The scene will not render correctly. Use `{ renderer: video.WEBGL }` (throws if WebGL is unavailable) instead of `video.AUTO` (silently falls back to Canvas).
+11:06:57 AM [vite] (client) [console.warn] HTML5 Audio pool exhausted, returning potentially locked audio object.
+11:07:02 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:02 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 200x300, truncating the frame grid to 0x0
+11:07:06 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at new Entity (http://localhost:63315/src/renderable/entity/entity.js:186:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/entity.spec.js?import&browserv=1796872026470:38:12
+11:07:07 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:10 AM [vite] (client) [console.warn] ShaderEffect: invalid WGSL body — a WGSL effect body must define `fn apply(color : vec4f, uv : vec2f) -> vec4f` (effect disabled)
+11:07:11 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:16 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:16 AM [vite] (client) [console.warn] melonJS: overriding Tiled object factory for shape type
+11:07:20 AM [vite] (client) [console.warn] ShaderEffect requires a GPU backend and is disabled on this renderer (no programmable pipeline)
+11:07:21 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.register (http://localhost:63315/src/system/legacy_pool.js:112:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/legacy_pool.spec.js?import&browserv=1796872041435:6:8
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1889:40
+    at runWithSuite (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2258:8)
+    at Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1889:10)
+    at Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1893:54)
+    at async Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1893:46)
+    at async http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2462:26
+11:07:21 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.pull (http://localhost:63315/src/system/legacy_pool.js:160:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/legacy_pool.spec.js?import&browserv=1796872041435:7:19
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1889:40
+    at runWithSuite (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2258:8)
+    at Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1889:10)
+    at Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1893:54)
+    at async Object.collect (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1893:46)
+    at async http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2462:26
+11:07:21 AM [vite] (client) [console.warn] Error
+    at warning (http://localhost:63315/src/lang/console.js:35:16)
+    at warnDeprecated (http://localhost:63315/src/system/legacy_pool.js:32:2)
+    at ObjectPool.push (http://localhost:63315/src/system/legacy_pool.js:217:3)
+    at http://localhost:63315/home/dev/feedback/uid76685/packages/melonjs/tests/legacy_pool.spec.js?import&browserv=1796872041435:19:9
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:302:11
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:1903:26
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2323:10)
+    at http://localhost:63315/@fs/home/dev/feedback/uid76685/node_modules/.pnpm/@vitest+runner@4.1.12/node_modules/@vitest/runner/dist/chunk-artifact.js?v=06b11310:2305:20
+11:07:23 AM [vite] (client) [console.warn] ShaderEffect has no undefined body and is disabled on this renderer (provide a { undefined: ... } source)
+11:07:24 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:29 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 69x69, truncating the frame grid to 276x138
+11:07:29 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 66x66, truncating the frame grid to 264x132
+11:07:35 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 35x35, truncating the frame grid to 140x70
+11:07:36 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:39 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:40 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:41 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+11:07:41 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 20x20, truncating the frame grid to 60x40
+11:07:43 AM [vite] (client) [console.warn] Spritesheet Texture for image: undefined is not divisible by 20x20, truncating the frame grid to 60x40
+11:07:43 AM [vite] (client) [console.warn] melonJS: gpuTilemap is enabled but the active renderer has no GPU tile-layer support — falling back to the legacy tile renderer for every tile layer
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |chromium| tests/font.spec.js > Font : Text > wordWrap > should wrap long text within the given width
+AssertionError: expected 110 to be less than or equal to 100
+ ❯ tests/font.spec.js:456:26
+    454|    );
+    455|    const metrics = font.measureText();
+    456|    expect(metrics.width).toBeLessThanOrEqual(100);
+       |                          ^
+    457|   });
+    458|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |chromium| tests/text-gradient.spec.js > Text — gradient fill > gives every line of a multi-line label the same ramp
+AssertionError: expected false to be true // Object.is equality
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- true[39m
+[31m+ false[39m
+
+ ❯ tests/text-gradient.spec.js:208:34
+    206|   expect(tops).toHaveLength(3);
+    207|   expect(near(tops[1], tops[0])).toBe(true);
+    208|   expect(near(tops[2], tops[0])).toBe(true);
+       |                                  ^
+    209|   // and the ramp really does run: the bottom of a line is far from it…
+    210|   expect(near(tops[0], "241,160,32")).toBe(false);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 560 passed (562)
+      Tests  2 failed | 13370 passed | 245 skipped (13617)
+   Start at  11:05:20
+   Duration  148.52s (transform 0ms, setup 3.56s, import 69.03s, tests 174.86s, environment 0ms)
+
+undefined
+/home/dev/feedback/uid76685/packages/melonjs:
+ ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL  Command failed with exit code 1: vitest run --config vitest.config.ts

@@ -1,0 +1,10 @@
+== concurrency repeat 1 ==
+{"workerCount":4,"iterationsPerWorker":20000,"capacity":32,"sharedArrayBuffer":true,"totalWrites":80000,"totalReads":80084,"totalPairChecks":80000,"elapsedMs":66.76,"result":"PASS"}
+== concurrency repeat 2 ==
+{"workerCount":4,"iterationsPerWorker":20000,"capacity":32,"sharedArrayBuffer":true,"totalWrites":80000,"totalReads":80084,"totalPairChecks":80000,"elapsedMs":69.85,"result":"PASS"}
+== concurrency repeat 3 ==
+{"workerCount":4,"iterationsPerWorker":20000,"capacity":32,"sharedArrayBuffer":true,"totalWrites":80000,"totalReads":80084,"totalPairChecks":80000,"elapsedMs":69.57,"result":"PASS"}
+== concurrency repeat 4 ==
+{"workerCount":4,"iterationsPerWorker":20000,"capacity":32,"sharedArrayBuffer":true,"totalWrites":80000,"totalReads":80084,"totalPairChecks":80000,"elapsedMs":65.35,"result":"PASS"}
+== concurrency repeat 5 ==
+{"workerCount":4,"iterationsPerWorker":20000,"capacity":32,"sharedArrayBuffer":true,"totalWrites":80000,"totalReads":80084,"totalPairChecks":80000,"elapsedMs":68.91,"result":"PASS"}

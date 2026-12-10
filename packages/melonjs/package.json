@@ -78,6 +78,8 @@
 		"build": "tsx scripts/build.js && pnpm types",
 		"dist": "pnpm clean && pnpm lint && pnpm vitest run && pnpm build && pnpm doc && cp ../../README.md ../../LICENSE.md .",
 		"dist:publish": "pnpm clean && pnpm lint && pnpm build && pnpm doc && cp ../../README.md ../../LICENSE.md .",
+		"bench:collision-groups": "node scripts/benchmarks/collision-group-validator.bench.mjs",
+		"bench:collision-groups:concurrency": "node scripts/benchmarks/collision-group-concurrency.mjs",
 		"doc": "tsx scripts/check-doc-readme.ts && pnpm doc:css && typedoc && tsx scripts/generate-llms-txt.ts",
 		"doc:watch": "typedoc --watch --skipErrorChecking --preserveWatchOutput --logLevel Error",
 		"serve": "serve docs",

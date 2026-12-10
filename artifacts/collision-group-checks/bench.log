@@ -1,0 +1,8 @@
+collision_bench_iterations_per_sample=500000
+collision_bench_samples=61
+legacy_median_ms=0.4791
+validator_method_median_ms=0.4777
+shared_predicate_median_ms=0.4643
+validator_overhead_ratio=0.9970
+shared_overhead_ratio=0.9690
+ratio_gate=1.05 validator_result=PASS
