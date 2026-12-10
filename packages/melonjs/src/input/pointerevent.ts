@@ -188,9 +188,6 @@ on(GAME_INIT, (app: Application) => {
 // some useful flags
 let pointerInitialized = false;
 
-// Track last event timestamp to prevent firing events out of order
-let lastTimeStamp = 0;
-
 // "active" list of supported events
 let activeEventList: string[] = [];
 
@@ -503,17 +500,6 @@ function dispatchEvent(normalizedEvents: Pointer[]): boolean {
 		const pointer = normalizedEvents.pop()!;
 		// and put it back into our cache
 		T_POINTERS.push(pointer);
-
-		// Do not fire older touch events (not required for PointerEvent type)
-		if (
-			pointer.isNormalized &&
-			typeof pointer.event!.timeStamp !== "undefined"
-		) {
-			if (pointer.event!.timeStamp < lastTimeStamp) {
-				continue;
-			}
-			lastTimeStamp = pointer.event!.timeStamp;
-		}
 
 		// set per region below, for the regions tested by a ray
 		pointer.hit3d = null;
@@ -989,7 +975,7 @@ function onPointerEvent(e: Event): void {
 	// check if mapped to a key. Not on a wheel turn: a wheel event always
 	// reports the main button, pressed or not, and would release its key
 	if (keycode && e.type !== WHEEL[0]) {
-		triggerKeyEvent(keycode, POINTER_DOWN.includes(e.type), button + 1);
+		triggerKeyEvent(keycode, POINTER_DOWN.includes(e.type), button + 1, e);
 	}
 }
 

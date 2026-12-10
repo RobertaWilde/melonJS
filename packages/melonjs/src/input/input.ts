@@ -42,3 +42,4 @@ export * from "./gamepad.ts";
 export * from "./key.ts";
 export * from "./keyboard.ts";
 export * from "./pointerevent.ts";
+export * from "./sequence.ts";

@@ -1,5 +1,6 @@
 import { BLUR, emit, KEYDOWN, KEYUP, on } from "../system/event.ts";
 import { preventDefault as preventDefaultAction } from "./input.ts";
+import { actionSequence } from "./sequence.ts";
 
 // corresponding actions
 const _keyStatus: Record<string, number> = {};
@@ -21,7 +22,7 @@ const _keyBindings: Record<number, string> = {};
 
 // the browser's event for a key with no binding, while the KEYDOWN listeners
 // run: one of them that uses the key can stop its default action
-let _unboundKeyDown: KeyboardEvent | undefined;
+let _unboundKeyDown: Event | undefined;
 
 /**
  * The code of the key of a browser event. The engine's key codes (`input.KEY`,
@@ -42,7 +43,7 @@ function keyCodeOf(event: KeyboardEvent): number {
  * @param [mouseButton] - the pointer button standing in for the key
  * @param [event] - the browser's event, when a keyboard sent it
  */
-function keyDown(keyCode: number, mouseButton?: number, event?: KeyboardEvent) {
+function keyDown(keyCode: number, mouseButton?: number, event?: Event) {
 	const action = _keyBindings[keyCode];
 
 	// a bound key follows its binding's preventDefault; an unbound one is left
@@ -56,6 +57,16 @@ function keyDown(keyCode: number, mouseButton?: number, event?: KeyboardEvent) {
 	}
 
 	if (action) {
+		// Browser auto-repeat is not a new press for a skill chain. Synthetic
+		// events and pointer-derived calls do not set `repeat`.
+		if ((event as KeyboardEvent | undefined)?.repeat !== true) {
+			actionSequence.push(
+				action,
+				true,
+				keyCode,
+				typeof event?.timeStamp === "number" ? event.timeStamp : undefined,
+			);
+		}
 		if (!_keyLocked[action]) {
 			const trigger = mouseButton ?? keyCode;
 			if (!_keyRefs[action][trigger]) {
@@ -75,12 +86,18 @@ function keyDown(keyCode: number, mouseButton?: number, event?: KeyboardEvent) {
  * @param [mouseButton] - the pointer button standing in for the key
  * @param [event] - the browser's event, when a keyboard sent it
  */
-function keyUp(keyCode: number, mouseButton?: number, event?: KeyboardEvent) {
+function keyUp(keyCode: number, mouseButton?: number, event?: Event) {
 	const action = _keyBindings[keyCode];
 
 	emit(KEYUP, action, keyCode);
 
 	if (action) {
+		actionSequence.push(
+			action,
+			false,
+			keyCode,
+			typeof event?.timeStamp === "number" ? event.timeStamp : undefined,
+		);
 		const trigger = mouseButton ?? keyCode;
 		delete _keyRefs[action][trigger];
 
@@ -206,6 +223,8 @@ export function keyStatus(action: string) {
  * @param keyCode - (See {@link input.KEY})
  * @param [status=false] - true to trigger a key down event, or false for key up event
  * @param [mouseButton] - the mouse button to trigger
+ * @param [event] - the originating DOM event, used for its timestamp in the
+ * ordered input sequence
  * @example
  * // trigger a key press
  * me.input.triggerKeyEvent(me.input.KEY.LEFT, true);
@@ -215,11 +234,12 @@ export function triggerKeyEvent(
 	keyCode: number,
 	status: boolean,
 	mouseButton?: number,
+	event?: Event,
 ) {
 	if (status) {
-		keyDown(keyCode, mouseButton);
+		keyDown(keyCode, mouseButton, event);
 	} else {
-		keyUp(keyCode, mouseButton);
+		keyUp(keyCode, mouseButton, event);
 	}
 }
 

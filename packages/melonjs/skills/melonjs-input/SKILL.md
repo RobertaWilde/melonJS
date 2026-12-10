@@ -72,6 +72,44 @@ it, and a button's own `bindKey` key (20.15.1, read on each press): with it
 off, the browser keeps its action for them too, such as scrolling the page
 around the game.
 
+### Keep rapid presses in the order the player pressed them
+
+A counter or an arrival-time listener answers “which action happened”, not
+“which press came first” when a fast burst is delivered as a reordered batch
+(synthetic events, bridged touch/mouse events, a replay source, or several input
+paths). `input.actionSequence` is a bounded `InputSequenceBuffer` that records
+bound key and `bindPointer` actions with the event timestamp and inserts each
+observation at its logical position. It is fed by the engine; consume the press
+batch once per gameplay judgement, usually in the state or entity `update()`:
+
+```js
+const skillForAction = { fire: "fireball", ice: "frost", lightning: "chain" };
+
+// in update(dt), before reading movement or running skill logic
+for (const press of input.actionSequence.drainPresses()) {
+    const skill = skillForAction[press.action];
+    if (skill) castSkill(skill); // fire, ice, lightning even if arrivals were reversed
+}
+```
+
+`drainPresses()` returns only press edges, oldest press first, and clears the
+buffer; `drain()` also returns releases, and `peek()` reads without consuming.
+Two presses of the same action remain separate entries, and browser key
+auto-repeat is not recorded as a new press. Do not cast a skill directly from a
+raw `KEYDOWN`/pointer callback when order can be reordered: that callback runs
+in arrival order. Route those events through the buffer (or push them yourself)
+and judge from the drained order.
+
+For an isolated sequence, replay, network queue or tests, create
+`new input.InputSequenceBuffer({ capacity })` and pass an explicit `order` when
+the producer knows the true press position; it takes precedence over
+`timestamp`. The comparator is total (`order`, then `timestamp`, then the
+monotonic receive serial), and the pure `input.sortInputSequence(events)`
+returns a new sorted array without mutating its input, so the same recorded
+sequence processed twice has the same result. The engine no longer drops a
+normalized pointer event merely because its timestamp is older than the last
+one; the ordering buffer is what places late events correctly.
+
 ### A mouse button as a key
 
 `bindPointer` makes a mouse button press a bound key, so a click fires the same
@@ -489,6 +527,8 @@ input.triggerKeyEvent(input.KEY.LEFT, false);   // release
 | `area: "screen"` stick still ignores part of the screen | a floating button's area comes first there — the overlap order is fixed buttons, fixed sticks, floating buttons, floating sticks |
 | a quick tap on a stick moves instead of acting | it leaned past `dpadThreshold` or outlasted `tap.time` before lifting |
 | stick has to be pushed well past its `threshold` before it registers | `threshold` is ADDED to the deadzone, not used instead of it |
+| two rapid skills come out in reverse order, or an older late click is missing | the skill acts in the event callback/arrival order or the old pointer timestamp guard discarded older events: drain `input.actionSequence.drainPresses()` once per judgement and cast from that ordered batch |
+| the same recorded input sequence gives a different skill order on replay | give each event a stable `order` or `timestamp`, or sort the raw array with `input.sortInputSequence()`; equal keys break by the receive serial/array index |
 | one half of a stick does nothing | each half is a separate `bindGamepad`, chosen by the sign of `threshold` |
 | a key stays pressed after its pad is unplugged, or a stick bound on one side holds its key after coming back to the centre (before 20.12) | update: an unplugged pad lets go of what it held, and a stick lets go when it returns to rest, even just past the centre |
 | a widget under an overlapping panel still lights up | the panel consumes no hover: return `false` from its `onOver` (presses already stop at UI elements; `UIPanel` with `blocking` does both) |

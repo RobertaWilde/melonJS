@@ -1,5 +1,13 @@
 # Changelog
 
+## [_unreleased_]
+
+### Added
+- Input: `InputSequenceBuffer` and the shared `input.actionSequence` order rapid bound key and pointer action presses by explicit press order or event timestamp, so events that arrive out of order are judged in the player's press order; `drain()`, `drainPresses()`, `peek()`, `sortInputSequence()` and `compareInputSequence()` provide deterministic replay and testing. Bound keyboard and `bindPointer` actions are recorded automatically, including press/release timestamps
+
+### Fixed
+- Input: the pointer dispatcher no longer discards a normalized event whose timestamp is older than the previous event; late or reordered pointer events still reach their handlers and can be placed by `InputSequenceBuffer`
+
 ## [20.19.0] (melonJS 2) - _2026-12-07_
 
 **Highlights:** a simple built-in 3D physics: a character can walk, jump and collide on a 3D level with no adapter to download. For a full 3D simulation, see [`@melonjs/rapier3d-adapter`](https://www.npmjs.com/package/@melonjs/rapier3d-adapter). The built-in physics also takes about **70 to 90%** less time, in 2D and in 3D, and leaves about **90%** less for the garbage collector.
